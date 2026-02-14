@@ -369,8 +369,18 @@ export async function getStaticPaths() {
   const projectsPath = path.join(process.cwd(), 'data', 'projects.json');
   const projects = JSON.parse(fs.readFileSync(projectsPath, 'utf-8'));
   
+  // List of slugs that already have their own static JS files in pages/projects/
+  const existingFiles = [
+    'neobank-core',
+    'sentinel-ai',
+    'lumina-commerce',
+    'vital-sync',
+    'atlas-navigator',
+    'quantum-labs'
+  ];
+
   const paths = projects
-    .filter(p => p.view_project)
+    .filter(p => p.view_project && !existingFiles.includes(p.view_project))
     .map(project => ({
       params: { slug: project.view_project }
     }));
