@@ -371,12 +371,8 @@ export async function getStaticPaths() {
   
   // List of slugs that already have their own static JS files in pages/projects/
   const existingFiles = [
-    'neobank-core',
-    'sentinel-ai',
-    'lumina-commerce',
-    'vital-sync',
-    'atlas-navigator',
-    'quantum-labs'
+    'dr-julian-vance',
+    'clinicos'
   ];
 
   const paths = projects
