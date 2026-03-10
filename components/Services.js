@@ -6,7 +6,7 @@ import { SectionHeader, AnimatedCard } from './ui';
 const services = [
   {
     title: 'Brand Identity Studio',
-    description: 'Distinct visual identities that build recognition and lasting first impressions. We create memorable brands that communicate your unique value proposition.',
+    description: 'Memorable visual identities that build recognition and lasting impressions.',
     features: [
       'Logo design',
       'Brand color and typography',
@@ -23,7 +23,7 @@ const services = [
   },
   {
     title: 'Experience Design',
-    description: 'Clean, intuitive interfaces that guide user interaction effortlessly. We design experiences that convert visitors into customers.',
+    description: 'Intuitive interfaces that convert visitors into customers.',
     features: [
       'Interface design (2-5 pages)',
       'User flow and wireframes',
@@ -39,7 +39,7 @@ const services = [
   },
   {
     title: 'Digital Presence',
-    description: 'Websites designed to look professional and perform smoothly across devices. We build digital presence that establishes credibility.',
+    description: 'Professional websites that perform smoothly across all devices.',
     features: [
       'UI/UX design',
       'Responsive layouts',
@@ -56,7 +56,7 @@ const services = [
   },
   {
     title: 'Custom Engine',
-    description: 'Tailored systems and digital platforms built around your exact needs. We engineer solutions that scale with your business.',
+    description: 'Tailored digital platforms built around your exact needs.',
     features: [
       'Strategy and product design',
       'Web and App development',
@@ -96,6 +96,7 @@ export default function Services() {
               isInView={isInView} 
               index={index}
             >
+              {/* Top content wrapper - grows to push pricing to same position */}
               {/* Icon */}
               <div className="text-gray-400 group-hover:text-primary transition-colors duration-300 mb-3 sm:mb-4">
                 {service.icon}
@@ -107,7 +108,7 @@ export default function Services() {
               </h3>
 
               {/* Description */}
-              <p className="text-body flex-grow mb-4 sm:mb-6">
+              <p className="text-body mb-5 min-h-[4.5rem]">
                 {service.description}
               </p>
 
