@@ -43,7 +43,7 @@ export default function Portfolio({ projects }) {
                   src={project.image}
                   alt={project.title}
                   fill
-                  className={`object-cover transition-all duration-700 ${
+                  className={`object-cover object-top transition-all duration-700 ${
                     hoveredId === project.id 
                       ? 'grayscale-0 scale-105' 
                       : 'grayscale scale-100'
@@ -63,12 +63,12 @@ export default function Portfolio({ projects }) {
 
               {/* Project Info - Below Card */}
               <div className="mt-4 sm:mt-5 flex items-start justify-between gap-4">
-                <div>
+                <div className="min-w-0 flex-1">
                   <h3 className="text-lg sm:text-xl font-bold text-white group-hover:text-primary transition-colors duration-300">
                     {project.title}
                   </h3>
-                  <p className="text-xs sm:text-sm text-gray-400 mt-1">
-                    {project.category}
+                  <p className="text-xs sm:text-sm text-gray-400 mt-1 truncate">
+                    {project.description}
                   </p>
                 </div>
                 {project.view_project && (
@@ -87,8 +87,8 @@ export default function Portfolio({ projects }) {
           ))}
         </div>
 
-        {/* View All Button */}
-        <motion.div
+        {/* View All Button - Hidden for now */}
+        {/* <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.4 }}
@@ -104,7 +104,7 @@ export default function Portfolio({ projects }) {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
           </motion.button>
-        </motion.div>
+        </motion.div> */}
       </div>
     </section>
   );

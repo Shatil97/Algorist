@@ -1,50 +1,18 @@
 [
   {
     "id": 1,
-    "title": "NeoBank Core",
-    "category": "Fintech • Dashboard Design • System Architecture",
-    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
-    "description": "A comprehensive digital banking platform with intuitive dashboard design and robust system architecture for modern financial services.",
-    "view_project": "neobank-core"
+    "title": "Dr. Julian Vance",
+    "category": "Healthcare • Landing Page • Conversion",
+    "image": "/projects_images/doctorlandingpage.png",
+    "description": "The Page That Put a Healer on the Map",
+    "view_project": "dr-julian-vance"
   },
   {
     "id": 2,
-    "title": "Sentinel AI",
-    "category": "Cybersecurity • AI/ML Tech • Automation",
-    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80",
-    "description": "An intelligent security monitoring system powered by machine learning for real-time threat detection and automated response.",
-    "view_project": "sentinel-ai"
-  },
-  {
-    "id": 3,
-    "title": "Lumina Commerce",
-    "category": "E-commerce • Analytics • Strategy",
-    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
-    "description": "A premium e-commerce platform with advanced analytics and strategic optimization for maximum conversion rates.",
-    "view_project": "lumina-commerce"
-  },
-  {
-    "id": 4,
-    "title": "Vital Sync",
-    "category": "Health Tech • Mobile App • Cloud Infrastructure",
-    "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80",
-    "description": "A health monitoring application with real-time synchronization and cloud-based infrastructure for seamless data management.",
-    "view_project": "vital-sync"
-  },
-  {
-    "id": 5,
-    "title": "Atlas Navigator",
-    "category": "Travel Tech • UX Design • API Integration",
-    "image": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&q=80",
-    "description": "A smart travel planning platform with intuitive user experience and seamless third-party API integrations.",
-    "view_project": "atlas-navigator"
-  },
-  {
-    "id": 6,
-    "title": "Quantum Labs",
-    "category": "Research • Data Visualization • Web Platform",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    "description": "A research collaboration platform featuring advanced data visualization tools for scientific breakthroughs.",
-    "view_project": "quantum-labs"
+    "title": "ClinicOS",
+    "category": "Healthcare • Dashboard • Operations",
+    "image": "/projects_images/clinicos.png",
+    "description": "The Clinic That Learned to Breathe Again",
+    "view_project": "clinicos"
   }
 ]
